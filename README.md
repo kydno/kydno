@@ -1,4 +1,4 @@
-I'm Kadin. I build games and apps.
+I build games and apps.
 
 ## Current Projects
 
